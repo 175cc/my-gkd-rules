@@ -9,6 +9,7 @@ export default defineGkdApp({
       name: '开屏弹窗',
       desc: '我知道了',
       enable: false,
+      resetMatch: 'app',
       rules: [
         {
           key: 0,
