@@ -9,13 +9,12 @@ export default defineGkdApp({
       name: '开屏弹窗',
       desc: '我知道了',
       enable: false,
+      fastQuery: true,
+      actionMaximum: 1,
       resetMatch: 'app',
       rules: [
         {
-          key: 0,
           matches: ['[id="android:id/button1"]'],
-          fastQuery: true,
-          actionMaximum: 1,
           activityIds: ['.ui.MainActivity'],
         },
       ],
